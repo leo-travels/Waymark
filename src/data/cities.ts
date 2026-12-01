@@ -1,0 +1,348 @@
+/**
+ * Starter list of well-known U.S. cities.
+ *
+ * This is a curated name list, not a ranking and not a complete list.
+ * Coordinates are the representative internal points (INTPTLAT / INTPTLONG)
+ * from the U.S. Census Bureau 2024 Gazetteer File for places, copied for the
+ * census place named in each entry's source. Do not invent coordinates and do
+ * not add population figures.
+ *
+ * Gazetteer:
+ * https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2024.html
+ *
+ * To add a city, append an object with a unique id, name, postal state
+ * (or DC), latitude, and longitude. censusGeoid is optional. Changing an id
+ * orphans any progress already stored under the old id.
+ */
+export type City = {
+  id: string;
+  name: string;
+  state: string;
+  lat: number;
+  lon: number;
+  censusGeoid?: string;
+};
+
+export const cities: City[] = [
+  {
+    id: "albuquerque-nm",
+    name: "Albuquerque",
+    state: "NM",
+    lat: 35.10478,
+    lon: -106.646809,
+    censusGeoid: "3502000",
+  },
+  {
+    id: "anchorage-ak",
+    name: "Anchorage",
+    state: "AK",
+    lat: 61.17425,
+    lon: -149.284329,
+    censusGeoid: "0203000",
+  },
+  {
+    id: "asheville-nc",
+    name: "Asheville",
+    state: "NC",
+    lat: 35.570972,
+    lon: -82.552725,
+    censusGeoid: "3702140",
+  },
+  {
+    id: "atlanta-ga",
+    name: "Atlanta",
+    state: "GA",
+    lat: 33.762909,
+    lon: -84.422675,
+    censusGeoid: "1304000",
+  },
+  {
+    id: "austin-tx",
+    name: "Austin",
+    state: "TX",
+    lat: 30.298622,
+    lon: -97.754134,
+    censusGeoid: "4805000",
+  },
+  {
+    id: "baltimore-md",
+    name: "Baltimore",
+    state: "MD",
+    lat: 39.300032,
+    lon: -76.610476,
+    censusGeoid: "2404000",
+  },
+  {
+    id: "boston-ma",
+    name: "Boston",
+    state: "MA",
+    lat: 42.338551,
+    lon: -71.018253,
+    censusGeoid: "2507000",
+  },
+  {
+    id: "charleston-sc",
+    name: "Charleston",
+    state: "SC",
+    lat: 32.828017,
+    lon: -79.972896,
+    censusGeoid: "4513330",
+  },
+  {
+    id: "charlotte-nc",
+    name: "Charlotte",
+    state: "NC",
+    lat: 35.209045,
+    lon: -80.83099,
+    censusGeoid: "3712000",
+  },
+  {
+    id: "chicago-il",
+    name: "Chicago",
+    state: "IL",
+    lat: 41.837045,
+    lon: -87.684939,
+    censusGeoid: "1714000",
+  },
+  {
+    id: "dallas-tx",
+    name: "Dallas",
+    state: "TX",
+    lat: 32.793333,
+    lon: -96.766513,
+    censusGeoid: "4819000",
+  },
+  {
+    id: "denver-co",
+    name: "Denver",
+    state: "CO",
+    lat: 39.76185,
+    lon: -104.881105,
+    censusGeoid: "0820000",
+  },
+  {
+    id: "detroit-mi",
+    name: "Detroit",
+    state: "MI",
+    lat: 42.383037,
+    lon: -83.102237,
+    censusGeoid: "2622000",
+  },
+  {
+    id: "honolulu-hi",
+    name: "Honolulu",
+    state: "HI",
+    lat: 21.324347,
+    lon: -157.84764,
+    censusGeoid: "1571550",
+  },
+  {
+    id: "houston-tx",
+    name: "Houston",
+    state: "TX",
+    lat: 29.785743,
+    lon: -95.388806,
+    censusGeoid: "4835000",
+  },
+  {
+    id: "kansas-city-mo",
+    name: "Kansas City",
+    state: "MO",
+    lat: 39.125155,
+    lon: -94.550313,
+    censusGeoid: "2938000",
+  },
+  {
+    id: "key-west-fl",
+    name: "Key West",
+    state: "FL",
+    lat: 24.565063,
+    lon: -81.775539,
+    censusGeoid: "1236550",
+  },
+  {
+    id: "las-vegas-nv",
+    name: "Las Vegas",
+    state: "NV",
+    lat: 36.233499,
+    lon: -115.264037,
+    censusGeoid: "3240000",
+  },
+  {
+    id: "los-angeles-ca",
+    name: "Los Angeles",
+    state: "CA",
+    lat: 34.019394,
+    lon: -118.410825,
+    censusGeoid: "0644000",
+  },
+  {
+    id: "memphis-tn",
+    name: "Memphis",
+    state: "TN",
+    lat: 35.109164,
+    lon: -89.968511,
+    censusGeoid: "4748000",
+  },
+  {
+    id: "miami-fl",
+    name: "Miami",
+    state: "FL",
+    lat: 25.775163,
+    lon: -80.208615,
+    censusGeoid: "1245000",
+  },
+  {
+    id: "minneapolis-mn",
+    name: "Minneapolis",
+    state: "MN",
+    lat: 44.963324,
+    lon: -93.26832,
+    censusGeoid: "2743000",
+  },
+  {
+    id: "nashville-tn",
+    name: "Nashville",
+    state: "TN",
+    lat: 36.1718,
+    lon: -86.785002,
+    censusGeoid: "4752006",
+  },
+  {
+    id: "new-orleans-la",
+    name: "New Orleans",
+    state: "LA",
+    lat: 30.05342,
+    lon: -89.934502,
+    censusGeoid: "2255000",
+  },
+  {
+    id: "new-york-ny",
+    name: "New York",
+    state: "NY",
+    lat: 40.662712,
+    lon: -73.938677,
+    censusGeoid: "3651000",
+  },
+  {
+    id: "orlando-fl",
+    name: "Orlando",
+    state: "FL",
+    lat: 28.40865,
+    lon: -81.254805,
+    censusGeoid: "1253000",
+  },
+  {
+    id: "philadelphia-pa",
+    name: "Philadelphia",
+    state: "PA",
+    lat: 40.009376,
+    lon: -75.133346,
+    censusGeoid: "4260000",
+  },
+  {
+    id: "phoenix-az",
+    name: "Phoenix",
+    state: "AZ",
+    lat: 33.572154,
+    lon: -112.090132,
+    censusGeoid: "0455000",
+  },
+  {
+    id: "pittsburgh-pa",
+    name: "Pittsburgh",
+    state: "PA",
+    lat: 40.439936,
+    lon: -79.975676,
+    censusGeoid: "4261000",
+  },
+  {
+    id: "portland-or",
+    name: "Portland",
+    state: "OR",
+    lat: 45.536951,
+    lon: -122.649971,
+    censusGeoid: "4159000",
+  },
+  {
+    id: "salt-lake-city-ut",
+    name: "Salt Lake City",
+    state: "UT",
+    lat: 40.776928,
+    lon: -111.930991,
+    censusGeoid: "4967000",
+  },
+  {
+    id: "san-antonio-tx",
+    name: "San Antonio",
+    state: "TX",
+    lat: 29.462809,
+    lon: -98.524635,
+    censusGeoid: "4865000",
+  },
+  {
+    id: "san-diego-ca",
+    name: "San Diego",
+    state: "CA",
+    lat: 32.814977,
+    lon: -117.135562,
+    censusGeoid: "0666000",
+  },
+    // Internal point is pulled west: the city and county includes the Farallon Islands.
+  {
+    id: "san-francisco-ca",
+    name: "San Francisco",
+    state: "CA",
+    lat: 37.727239,
+    lon: -123.032229,
+    censusGeoid: "0667000",
+  },
+  {
+    id: "san-jose-ca",
+    name: "San Jose",
+    state: "CA",
+    lat: 37.296011,
+    lon: -121.814552,
+    censusGeoid: "0668000",
+  },
+  {
+    id: "santa-fe-nm",
+    name: "Santa Fe",
+    state: "NM",
+    lat: 35.661981,
+    lon: -105.981815,
+    censusGeoid: "3570500",
+  },
+  {
+    id: "savannah-ga",
+    name: "Savannah",
+    state: "GA",
+    lat: 32.018043,
+    lon: -81.196492,
+    censusGeoid: "1369000",
+  },
+  {
+    id: "seattle-wa",
+    name: "Seattle",
+    state: "WA",
+    lat: 47.619335,
+    lon: -122.351538,
+    censusGeoid: "5363000",
+  },
+  {
+    id: "st-louis-mo",
+    name: "St. Louis",
+    state: "MO",
+    lat: 38.635699,
+    lon: -90.244582,
+    censusGeoid: "2965000",
+  },
+  {
+    id: "washington-dc",
+    name: "Washington",
+    state: "DC",
+    lat: 38.904247,
+    lon: -77.016517,
+    censusGeoid: "1150000",
+  },
+];

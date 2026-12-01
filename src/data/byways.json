@@ -1,0 +1,1893 @@
+{
+  "retrieved": "2026-12-01",
+  "source": "https://fhwaapps.fhwa.dot.gov/bywaysp/byways",
+  "about": "https://fhwaapps.fhwa.dot.gov/bywaysp/about",
+  "note": "All 184 roads in the FHWA America's Byways directory. States and designation types are those published on each entry. Hawaii and Texas have no road in this collection. A listed state set can be smaller than a road's popular route.",
+  "byways": [
+    {
+      "id": "2477",
+      "name": "A1A Scenic & Historic Coastal Byway",
+      "states": [
+        "FL"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "13791",
+      "name": "Acadia All-American Road",
+      "states": [
+        "ME"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2442",
+      "name": "Alabama's Coastal Connection",
+      "states": [
+        "AL"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "12398",
+      "name": "Alaska Marine Highway",
+      "states": [
+        "AK"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "13793",
+      "name": "Amish Country Byway",
+      "states": [
+        "OH"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "10246",
+      "name": "Arroyo Seco Historic Parkway - Route 110",
+      "states": [
+        "CA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "13794",
+      "name": "Ashley River Road",
+      "states": [
+        "SC"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2271",
+      "name": "Baltimore's Historic Charles Street",
+      "states": [
+        "MD"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2066",
+      "name": "Bayou Teche Scenic Byway",
+      "states": [
+        "LA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81510",
+      "name": "Bayshore Heritage Byway",
+      "states": [
+        "NJ"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2281",
+      "name": "Beartooth Highway",
+      "states": [
+        "MT",
+        "WY"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2599",
+      "name": "Big Bend Scenic Byway",
+      "states": [
+        "FL"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2062",
+      "name": "Billy the Kid Trail",
+      "states": [
+        "NM"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2280",
+      "name": "Blue Ridge Parkway",
+      "states": [
+        "NC",
+        "VA"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "81499",
+      "name": "Bold Coast Scenic Byway",
+      "states": [
+        "ME"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81497",
+      "name": "Boom or Bust Byway",
+      "states": [
+        "LA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "64115",
+      "name": "Brandywine Valley Scenic Byway",
+      "states": [
+        "PA",
+        "DE"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2144",
+      "name": "Cascade Lakes Scenic Byway",
+      "states": [
+        "OR"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2063",
+      "name": "Cascade Loop",
+      "states": [
+        "WA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2282",
+      "name": "Cherohala Skyway",
+      "states": [
+        "NC",
+        "TN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2161",
+      "name": "Cherokee Foothills Scenic Highway",
+      "states": [
+        "SC"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2346",
+      "name": "Cherokee Hills Byway",
+      "states": [
+        "OK"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2261",
+      "name": "Chesapeake Country Scenic Byway",
+      "states": [
+        "MD"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2226",
+      "name": "Chinook Scenic Byway",
+      "states": [
+        "WA"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "39538",
+      "name": "City of Las Vegas, Las Vegas Boulevard National Scenic Byway",
+      "states": [
+        "NV"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "10346",
+      "name": "Coal Heritage Trail",
+      "states": [
+        "WV"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "60441",
+      "name": "Colonial Parkway",
+      "states": [
+        "VA"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2106",
+      "name": "Colorado River Headwaters Byway",
+      "states": [
+        "CO"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2487",
+      "name": "Connecticut River Byway",
+      "states": [
+        "MA",
+        "NH",
+        "VT"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2451",
+      "name": "Connecticut State Route 169",
+      "states": [
+        "CT"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "13828",
+      "name": "Copper Country Trail",
+      "states": [
+        "MI"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2059",
+      "name": "Coronado Trail Scenic Byway",
+      "states": [
+        "AZ"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "54772",
+      "name": "Coulee Corridor Scenic Byway",
+      "states": [
+        "WA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2567",
+      "name": "Country Music Highway",
+      "states": [
+        "KY"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2454",
+      "name": "Creole Nature Trail",
+      "states": [
+        "LA"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2588",
+      "name": "Crowley's Ridge Parkway",
+      "states": [
+        "AR",
+        "MO"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81521",
+      "name": "Cumberland Historic Byway",
+      "states": [
+        "TN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2176",
+      "name": "Death Valley Scenic Byway",
+      "states": [
+        "CA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81486",
+      "name": "Delaware Bayshore Byway",
+      "states": [
+        "DE"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2463",
+      "name": "Delaware River Scenic Byway",
+      "states": [
+        "NJ"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2474",
+      "name": "Dinosaur Diamond Prehistoric Highway",
+      "states": [
+        "CO",
+        "UT"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81527",
+      "name": "Door County Coastal Byway",
+      "states": [
+        "WI"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "76017",
+      "name": "East Tennessee Crossing",
+      "states": [
+        "TN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2305",
+      "name": "Ebbetts Pass Scenic Byway",
+      "states": [
+        "CA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2455",
+      "name": "Edge of the Wilderness",
+      "states": [
+        "MN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "73595",
+      "name": "Edisto Island National Scenic Byway",
+      "states": [
+        "SC"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2065",
+      "name": "El Camino Real",
+      "states": [
+        "NM"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2290",
+      "name": "Flaming Gorge - Green River Basin Scenic Byway",
+      "states": [
+        "WY"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2008",
+      "name": "Flaming Gorge-Uintas National Scenic Byway",
+      "states": [
+        "UT"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2095",
+      "name": "Flint Hills Scenic Byway",
+      "states": [
+        "KS"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "75864",
+      "name": "Florida Black Bear Scenic Byway",
+      "states": [
+        "FL"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2555",
+      "name": "Florida Keys Scenic Highway",
+      "states": [
+        "FL"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "77229",
+      "name": "Forest Heritage National Scenic Byway",
+      "states": [
+        "NC"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2108",
+      "name": "Frontier Pathways Scenic and Historic Byway",
+      "states": [
+        "CO"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "60807",
+      "name": "George Washington Memorial Parkway",
+      "states": [
+        "VA"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2091",
+      "name": "Geronimo Trail Scenic Byway",
+      "states": [
+        "NM"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2483",
+      "name": "Glenn Highway",
+      "states": [
+        "AK"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2109",
+      "name": "Gold Belt Tour Scenic and Historic Byway",
+      "states": [
+        "CO"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2103",
+      "name": "Grand Mesa Scenic and Historic Byway",
+      "states": [
+        "CO"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2243",
+      "name": "Grand Rounds Scenic Byway",
+      "states": [
+        "MN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2488",
+      "name": "Great Lakes Seaway Trail",
+      "states": [
+        "NY",
+        "PA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2279",
+      "name": "Great River Road",
+      "states": [
+        "AR",
+        "IL",
+        "IA",
+        "KY",
+        "LA",
+        "MN",
+        "MS",
+        "MO",
+        "TN",
+        "WI"
+      ],
+      "designations": [
+        "all-american-road",
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "13548",
+      "name": "Gunflint Trail Scenic Byway",
+      "states": [
+        "MN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "12395",
+      "name": "Haines Highway - Valley of the Eagles",
+      "states": [
+        "AK"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2260",
+      "name": "Harriet Tubman Underground Railroad Byway",
+      "states": [
+        "MD"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2145",
+      "name": "Hells Canyon Scenic Byway",
+      "states": [
+        "OR"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2460",
+      "name": "Highland Scenic Highway",
+      "states": [
+        "WV"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2240",
+      "name": "Historic Bluff Country Scenic Byway",
+      "states": [
+        "MN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2141",
+      "name": "Historic Columbia River Highway",
+      "states": [
+        "OR"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2278",
+      "name": "Historic National Road",
+      "states": [
+        "IL",
+        "IN",
+        "MD",
+        "OH",
+        "PA",
+        "WV"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2489",
+      "name": "Historic Route 66",
+      "states": [
+        "AZ",
+        "IL",
+        "NM",
+        "OK",
+        "CA",
+        "MO"
+      ],
+      "designations": [
+        "all-american-road",
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2598",
+      "name": "Hocking Hills Scenic Byway",
+      "states": [
+        "OH"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "58611",
+      "name": "Illinois River Road",
+      "states": [
+        "IL"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "16199",
+      "name": "Indian River Lagoon National Scenic Byway",
+      "states": [
+        "FL"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "76130",
+      "name": "Indiana's Historic Pathways",
+      "states": [
+        "IN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2486",
+      "name": "International Selkirk Loop",
+      "states": [
+        "ID",
+        "WA"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2061",
+      "name": "Jemez Mountain Trail",
+      "states": [
+        "NM"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2343",
+      "name": "Journey Through Hallowed Ground Byway",
+      "states": [
+        "MD",
+        "PA",
+        "VA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "10465",
+      "name": "Kaibab Plateau-North Rim Parkway",
+      "states": [
+        "AZ"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2458",
+      "name": "Kancamagus Scenic Byway",
+      "states": [
+        "NH"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81500",
+      "name": "Katahdin Woods & Waters Scenic Byway",
+      "states": [
+        "ME"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "59836",
+      "name": "Lake Erie Coastal Ohio Trail",
+      "states": [
+        "OH"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2456",
+      "name": "Lake Tahoe - Eastshore Drive",
+      "states": [
+        "NV"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2479",
+      "name": "Lakes to Locks Passage",
+      "states": [
+        "NY"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "49776",
+      "name": "Lariat Loop Scenic and Historic Byway",
+      "states": [
+        "CO"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2032",
+      "name": "Las Vegas Strip",
+      "states": [
+        "NV"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2348",
+      "name": "Lincoln Heritage Scenic Highway",
+      "states": [
+        "KY"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "13750",
+      "name": "Lincoln Highway",
+      "states": [
+        "IL"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81493",
+      "name": "Lincoln Highway Heritage Byway",
+      "states": [
+        "IA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81508",
+      "name": "Lincoln Highway Scenic & History Byway",
+      "states": [
+        "NE"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2187",
+      "name": "Loess Hills National Scenic Byway",
+      "states": [
+        "IA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2001",
+      "name": "Logan Canyon Scenic Byway",
+      "states": [
+        "UT"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2148",
+      "name": "McKenzie Pass-Santiam Pass Scenic Byway",
+      "states": [
+        "OR"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "10393",
+      "name": "Meeting of the Great Rivers Scenic Route",
+      "states": [
+        "IL"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2452",
+      "name": "Merritt Parkway",
+      "states": [
+        "CT"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "10345",
+      "name": "Midland Trail",
+      "states": [
+        "WV"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2462",
+      "name": "Millstone Valley Scenic Byway",
+      "states": [
+        "NJ"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2211",
+      "name": "Minnesota River Valley Scenic Byway",
+      "states": [
+        "MN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "57185",
+      "name": "Mohawk Towpath Byway",
+      "states": [
+        "NY"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81504",
+      "name": "Mohawk Trail Scenic Byway",
+      "states": [
+        "MA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2228",
+      "name": "Mountains to Sound Greenway - I-90",
+      "states": [
+        "WA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "61400",
+      "name": "Mt. Hood Scenic Byway",
+      "states": [
+        "OR"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2285",
+      "name": "Natchez Trace Parkway",
+      "states": [
+        "AL",
+        "MS",
+        "TN"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2596",
+      "name": "Native American Scenic Byway",
+      "states": [
+        "ND",
+        "SD"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2012",
+      "name": "Nebo Loop Scenic Byway",
+      "states": [
+        "UT"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81515",
+      "name": "Newfound Gap Road Byway",
+      "states": [
+        "NC",
+        "TN"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "81522",
+      "name": "Norris Freeway",
+      "states": [
+        "TN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "11185",
+      "name": "North Shore Scenic Drive",
+      "states": [
+        "MN"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2043",
+      "name": "Northwest Passage Scenic Byway",
+      "states": [
+        "ID"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "10501",
+      "name": "Ohio & Erie Canalway",
+      "states": [
+        "OH"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2286",
+      "name": "Ohio River Scenic Byway",
+      "states": [
+        "IL",
+        "IN",
+        "OH"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "11510",
+      "name": "Old Canada Road Scenic Byway",
+      "states": [
+        "ME"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81495",
+      "name": "Old Frankfort Pike Historic and Scenic Byway",
+      "states": [
+        "KY"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81505",
+      "name": "Old King's Highway (Route 6A)",
+      "states": [
+        "MA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "75866",
+      "name": "Ormond Scenic Loop & Trail",
+      "states": [
+        "FL"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2142",
+      "name": "Outback Scenic Byway",
+      "states": [
+        "OR"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "12834",
+      "name": "Outer Banks Scenic Byway",
+      "states": [
+        "NC"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2143",
+      "name": "Pacific Coast Scenic Byway - Oregon",
+      "states": [
+        "OR"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "68569",
+      "name": "Palisades Scenic Byway",
+      "states": [
+        "NJ"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81561",
+      "name": "Palisades Scenic Byway",
+      "states": [
+        "NY"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "11180",
+      "name": "Paul Bunyan Scenic Byway",
+      "states": [
+        "MN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2037",
+      "name": "Payette River Scenic Byway",
+      "states": [
+        "ID"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2044",
+      "name": "Pend Oreille Scenic Byway",
+      "states": [
+        "ID"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2459",
+      "name": "Peter Norbeck Scenic Byway",
+      "states": [
+        "SD"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81573",
+      "name": "Pine Barrens Byway",
+      "states": [
+        "NJ"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2049",
+      "name": "Pioneer Historic Byway",
+      "states": [
+        "ID"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2457",
+      "name": "Pyramid Lake Scenic Byway",
+      "states": [
+        "NV"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "13830",
+      "name": "Rangeley Lakes Scenic Byway",
+      "states": [
+        "ME"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2482",
+      "name": "Red River Gorge Scenic Byway",
+      "states": [
+        "KY"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "11290",
+      "name": "Red Rock Scenic Byway",
+      "states": [
+        "AZ"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "40532",
+      "name": "Religious Freedom Byway",
+      "states": [
+        "MD"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81518",
+      "name": "Revolutionary Heritage Byway",
+      "states": [
+        "RI"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81488",
+      "name": "River of Lakes Heritage Corridor",
+      "states": [
+        "FL"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "10781",
+      "name": "River Road Scenic Byway",
+      "states": [
+        "MI"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2147",
+      "name": "Rogue-Umpqua Scenic Byway",
+      "states": [
+        "OR"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2301",
+      "name": "Route 1 - Big Sur Coast Highway",
+      "states": [
+        "CA"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2475",
+      "name": "Route 1 - San Luis Obispo North Coast Byway",
+      "states": [
+        "CA"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "13739",
+      "name": "Russell-Brasstown National Scenic Byway",
+      "states": [
+        "GA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2101",
+      "name": "San Juan Skyway",
+      "states": [
+        "CO"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "81509",
+      "name": "Sandhills Journey Scenic Byway",
+      "states": [
+        "NE"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2287",
+      "name": "Santa Fe Trail",
+      "states": [
+        "CO",
+        "NM"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2162",
+      "name": "Savannah River Scenic Byway",
+      "states": [
+        "SC"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2020",
+      "name": "Scenic Byway 12",
+      "states": [
+        "UT"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2023",
+      "name": "Scenic Byway 143 - Utah's Patchwork Parkway",
+      "states": [
+        "UT"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81489",
+      "name": "Scenic Highway 30A",
+      "states": [
+        "FL"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81484",
+      "name": "Scenic Highway of Legends",
+      "states": [
+        "CO"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "13792",
+      "name": "Schoodic Scenic Byway",
+      "states": [
+        "ME"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2050",
+      "name": "Selma to Montgomery March Byway",
+      "states": [
+        "AL"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "81523",
+      "name": "Sequatchie Valley Scenic Byway",
+      "states": [
+        "TN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "10390",
+      "name": "Seward Highway",
+      "states": [
+        "AK"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "16406",
+      "name": "Sheyenne River Valley Scenic Byway",
+      "states": [
+        "ND"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81485",
+      "name": "Silver Thread Colorado Scenic & Historic Byway",
+      "states": [
+        "CO"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "50186",
+      "name": "Sky Island Scenic Byway",
+      "states": [
+        "AZ"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "60646",
+      "name": "Skyline Drive",
+      "states": [
+        "VA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81501",
+      "name": "St. John Valley Cultural Byway/Fish River Scenic Byway",
+      "states": [
+        "ME"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "10351",
+      "name": "Staunton-Parkersburg Turnpike",
+      "states": [
+        "WV"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2231",
+      "name": "Stevens Pass Greenway",
+      "states": [
+        "WA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "13740",
+      "name": "Strait of Juan de Fuca Highway - SR 112",
+      "states": [
+        "WA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2485",
+      "name": "Talimena Scenic Drive",
+      "states": [
+        "AR",
+        "OK"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2057",
+      "name": "Talladega Scenic Drive",
+      "states": [
+        "AL"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81503",
+      "name": "The Battle Road Scenic Byway",
+      "states": [
+        "MA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "13831",
+      "name": "The Energy Loop: Huntington/Eccles Canyons Scenic Byway",
+      "states": [
+        "UT"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "12302",
+      "name": "The George Parks Highway Scenic Byway",
+      "states": [
+        "AK"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2302",
+      "name": "Tioga Road/Big Oak Flat Road",
+      "states": [
+        "CA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2119",
+      "name": "Top of the Rockies",
+      "states": [
+        "CO"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2597",
+      "name": "Trail of the Ancients",
+      "states": [
+        "CO",
+        "UT",
+        "NM"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2092",
+      "name": "Trail of the Mountain Spirits Scenic Byway",
+      "states": [
+        "NM"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2102",
+      "name": "Trail Ridge Road/Beaver Meadow Road",
+      "states": [
+        "CO"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "2094",
+      "name": "Turquoise Trail",
+      "states": [
+        "NM"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2587",
+      "name": "Volcanic Legacy Scenic Byway",
+      "states": [
+        "CA",
+        "OR"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "13753",
+      "name": "Washington Heritage Trail",
+      "states": [
+        "WV"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "13832",
+      "name": "West Cascades Scenic Byway",
+      "states": [
+        "OR"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2593",
+      "name": "Western Heritage Historic Byway",
+      "states": [
+        "ID"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81512",
+      "name": "Western Highlands Scenic Byway",
+      "states": [
+        "NJ"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "59011",
+      "name": "Wetlands and Wildlife Scenic Byway",
+      "states": [
+        "KS"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2256",
+      "name": "White Mountain Trail",
+      "states": [
+        "NH"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2064",
+      "name": "White Pass Scenic Byway",
+      "states": [
+        "WA"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "74696",
+      "name": "Whitewater Canal Scenic Byway",
+      "states": [
+        "IN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "6334",
+      "name": "Wichita Mountains Byway",
+      "states": [
+        "OK"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2566",
+      "name": "Wilderness Road Heritage Highway",
+      "states": [
+        "KY"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "81528",
+      "name": "Wisconsin Lake Superior Scenic Byway",
+      "states": [
+        "WI"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "2345",
+      "name": "Woodlands Trace",
+      "states": [
+        "KY",
+        "TN"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    },
+    {
+      "id": "13754",
+      "name": "Woodward Avenue (M-1) - Automotive Heritage Trail",
+      "states": [
+        "MI"
+      ],
+      "designations": [
+        "all-american-road"
+      ]
+    },
+    {
+      "id": "81524",
+      "name": "Zion Scenic Byway",
+      "states": [
+        "UT"
+      ],
+      "designations": [
+        "national-scenic-byway"
+      ]
+    }
+  ]
+}
