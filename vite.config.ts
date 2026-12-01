@@ -38,7 +38,9 @@ export default defineConfig(({ command, isPreview }) => {
           ],
         },
         workbox: {
-          globPatterns: ["**/*.{js,css,html,svg,png,woff2,ico}"],
+          // The byway lines are a lazy chunk. Precache it with the rest of the app.
+          globPatterns: ["**/*.{js,css,html,svg,png,woff2,ico,json}"],
+          maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
           navigateFallback: "index.html",
           navigateFallbackAllowlist: [/^\/Waymark\/?/],
         },

@@ -21,6 +21,7 @@ export const en = {
     parks: "Parks",
     cities: "Cities",
     drives: "Drives",
+    map: "Map",
     about: "About",
   },
   regions: {
@@ -48,7 +49,7 @@ export const en = {
     badges: "Badges",
     earned: (done: number, total: number) => `${done} of ${total} earned`,
     recent: "Recent",
-    recentEmpty: "Nothing checked off yet. The states map is a good place to start.",
+    recentEmpty: "Nothing checked off yet. The map shows where each place is.",
     backupHint: "Export a backup before you clear this browser's data.",
   },
   progress: {
@@ -84,6 +85,30 @@ export const en = {
     intro: "National Scenic Byways and All-American Roads designated by the Federal Highway Administration.",
     search: "Search drives",
   },
+  mapScreen: {
+    title: "Map",
+    intro: "States, parks, cities, and scenic byways on the state map. No street map.",
+    homeHint: "Parks, cities, and byways on one map.",
+    mapLabel: "Map of the United States with parks, cities, and scenic byways.",
+    layersLabel: "Map layers",
+    states: "States",
+    parks: "Parks",
+    cities: "Cities",
+    byways: "Byways",
+    loadingRoads: "Loading scenic byways…",
+    roadsUnavailable: "Scenic byway lines could not be loaded.",
+    zoomIn: "Zoom in",
+    zoomOut: "Zoom out",
+    showAll: "Show the whole map",
+    legendOn: "Checked",
+    legendOff: "Not yet",
+    legendPark: "Park",
+    legendCity: "City",
+    legendByway: "Byway",
+    offMap: "Outside this map",
+    offMapFocus: (name: string) => `${name} is outside this map. It is listed below.`,
+    missingRoad: "This byway has no line on the map yet.",
+  },
   list: {
     search: "Search",
     noMatches: (query: string) => `No matches for “${query}”.`,
@@ -93,6 +118,7 @@ export const en = {
     unmark: (name: string) => `Clear ${name}`,
     checked: "Checked",
     notYet: "Not yet",
+    showOnMap: (name: string) => `Show ${name} on the map`,
   },
   place: {
     visited: "Checked off",
@@ -104,6 +130,7 @@ export const en = {
     clearDate: "Clear date",
     note: "Note",
     noteHint: "Optional. Only stored on this device.",
+    locator: "Where this park is",
     characters: (used: number, max: number) => `${used} / ${max}`,
   },
   badges: {
@@ -174,18 +201,19 @@ export const en = {
     unaffiliated:
       "Waymark is unofficial. It is not affiliated with the National Park Service, the Federal Highway Administration, or the U.S. Census Bureau. It does not use National Park Service logos.",
     parks: (updated: string) =>
-      `Park names and states: National Park Service, National Park System list, updated ${updated}. Chiricahua National Park was designated on October 20, 2026. Coordinates are National Park Service administrative boundary centroids, rounded to 6 decimal places. That boundary dataset still had older labels for Chiricahua and New River Gorge when these coordinates were copied; names and states follow the system list.`,
+      `Park names and states: National Park Service, National Park System list, updated ${updated}. Chiricahua National Park was designated on October 20, 2026. Coordinates are National Park Service administrative boundary centroids, rounded to 6 decimal places, one point for each of the 64 parks. That boundary dataset still had older labels for Chiricahua and New River Gorge when these coordinates were copied; names and states follow the system list.`,
     byways: (retrieved: string) =>
-      `Scenic drives: Federal Highway Administration America's Byways directory, all 184 National Scenic Byways and All-American Roads, retrieved ${retrieved}. Hawaii and Texas have no road in that collection. Listed states are the ones FHWA publishes for each designation, which can be fewer than a road's popular route.`,
+      `Scenic drives: Federal Highway Administration America's Byways directory, all 184 National Scenic Byways and All-American Roads, retrieved ${retrieved}. Route lines are the FHWA America's Byways feature layer (public domain, September 2026), simplified with Douglas-Peucker. Every directory road matched a line. Hawaii and Texas have no road in that collection. Listed states are the ones FHWA publishes for each designation, which can be fewer than a road's popular route.`,
     cities:
       "City coordinates: U.S. Census Bureau 2024 Gazetteer Files, representative internal points (INTPTLAT / INTPTLONG) for the named places. This is a starter name list, not a ranking, and it includes no population figures. San Francisco's internal point sits near the Farallon Islands, which are part of the city and county.",
-    map: "State shapes: U.S. Census Bureau 2017 cartographic boundary files, simplified in the us-atlas project. State groups are the four Census regions. The map draws the 50 states and shows the District of Columbia as part of the outline, not as a state to check off.",
+    map: "State shapes: U.S. Census Bureau 2017 cartographic boundary files, simplified in the us-atlas project. The places map uses those shapes as its base and does not load a street map or any other tiles. State groups are the four Census regions. The map draws the 50 states and shows the District of Columbia as part of the outline, not as a state to check off. National Park of American Samoa and Virgin Islands National Park sit outside this projection, so they are listed under the map.",
     links: {
       nps: "National Park Service system list",
       chiricahua: "Chiricahua designation, October 20, 2026",
       boundaries: "NPS boundary centroids",
       byways: "America's Byways directory",
       bywaysAbout: "About America's Byways",
+      bywayRoutes: "FHWA America's Byways routes",
       gazetteer: "Census 2024 Gazetteer Files",
       regions: "Census regions",
       boundariesMap: "Census cartographic boundaries",

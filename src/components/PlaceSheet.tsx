@@ -5,6 +5,7 @@ import { todayYmd } from "../lib/dates";
 import { NOTE_LIMIT } from "../lib/transfer";
 import type { VisitRecord } from "../lib/types";
 import { useVisits } from "../visits/useVisits";
+import { ParkMiniMap } from "./ParkMiniMap";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 import { Label } from "./ui/label";
@@ -73,8 +74,18 @@ function PlaceEditor({ place }: { place: Place }) {
     }
   }
 
+  const lat = place.lat;
+  const lon = place.lon;
+  const showLocator = place.category === "park" && lat !== undefined && lon !== undefined;
+
   return (
     <div className="space-y-5">
+      {showLocator ? (
+        <div className="space-y-2">
+          <p className="text-sm text-muted-foreground">{strings.place.locator}</p>
+          <ParkMiniMap lat={lat} lon={lon} />
+        </div>
+      ) : null}
       <Button
         type="button"
         className="h-12 w-full text-base"

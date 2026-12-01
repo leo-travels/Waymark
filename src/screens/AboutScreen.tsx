@@ -16,6 +16,10 @@ const links = [
   { href: "https://fhwaapps.fhwa.dot.gov/bywaysp/byways", label: strings.about.links.byways },
   { href: "https://fhwaapps.fhwa.dot.gov/bywaysp/about", label: strings.about.links.bywaysAbout },
   {
+    href: "https://www.arcgis.com/home/item.html?id=8bda53a21f8b4c7ca2fc76523ba2110a",
+    label: strings.about.links.bywayRoutes,
+  },
+  {
     href: "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2024.html",
     label: strings.about.links.gazetteer,
   },

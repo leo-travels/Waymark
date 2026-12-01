@@ -53,6 +53,10 @@ export function HomeScreen() {
         <ProgressLink to="/cities" title={strings.progress.cities} progress={dashboard.cities} mode="percent" />
         <ProgressLink to="/drives" title={strings.progress.drives} progress={dashboard.drives} mode="count" />
       </div>
+      <Link to="/map" className="block rounded-2xl border bg-card p-4">
+        <h2 className="font-display text-2xl">{strings.mapScreen.title}</h2>
+        <p className="mt-1 text-sm text-muted-foreground">{strings.mapScreen.homeHint}</p>
+      </Link>
       <section className="space-y-4">
         <div className="flex items-baseline justify-between">
           <h2 className="font-display text-2xl">{strings.home.badges}</h2>

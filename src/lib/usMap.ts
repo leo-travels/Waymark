@@ -23,8 +23,12 @@ export type ProjectedState = {
   d: string;
 };
 
+export function usProjection(width: number, height: number) {
+  return geoAlbersUsa().fitSize([width, height], stateMapCollection);
+}
+
 export function projectStates(width: number, height: number): ProjectedState[] {
-  const projection = geoAlbersUsa().fitSize([width, height], stateMapCollection);
+  const projection = usProjection(width, height);
   const path = geoPath(projection);
   const projected: ProjectedState[] = [];
   for (const item of stateMapCollection.features) {

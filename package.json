@@ -9,7 +9,8 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "test": "vitest run",
-    "catalogs": "python3 scripts/build-catalogs.py"
+    "catalogs": "python3 scripts/build-catalogs.py",
+    "geometry": "python3 scripts/build-byway-geometry.py"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.3.0",

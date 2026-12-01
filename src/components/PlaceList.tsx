@@ -1,8 +1,11 @@
 import type { ReactNode } from "react";
+import { MapPin } from "lucide-react";
+import { useNavigate } from "react-router";
 import { strings } from "../i18n";
 import type { Place } from "../lib/catalog";
 import { placeSubtitle } from "../lib/catalog";
 import { formatYmd } from "../lib/dates";
+import { showPlaceOnMap } from "../lib/mapFocus";
 import type { VisitRecord } from "../lib/types";
 import { Input } from "./ui/input";
 
@@ -40,6 +43,7 @@ export function PlaceList({
   onOpen: (placeId: string) => void;
   onToggle: (place: Place) => void;
 }) {
+  const navigate = useNavigate();
   if (places.length === 0) {
     return (
       <p className="rounded-2xl border border-dashed px-4 py-8 text-center text-muted-foreground">
@@ -54,6 +58,7 @@ export function PlaceList({
         const record = visits[place.id];
         const visited = record?.visited === true;
         const date = visited && record?.visitedOn ? formatYmd(record.visitedOn) : "";
+        const canShowOnMap = place.category === "park" || place.category === "city" || place.category === "byway";
         return (
           <li key={place.id} className="flex items-stretch border-b last:border-b-0">
             <button
@@ -86,6 +91,16 @@ export function PlaceList({
                 {visited && !date ? ` · ${strings.list.checked}` : ""}
               </span>
             </button>
+            {canShowOnMap ? (
+              <button
+                type="button"
+                className="grid min-h-14 w-12 shrink-0 place-items-center text-primary"
+                aria-label={strings.list.showOnMap(place.name)}
+                onClick={() => showPlaceOnMap(navigate, place.id)}
+              >
+                <MapPin aria-hidden="true" className="size-5" />
+              </button>
+            ) : null}
           </li>
         );
       })}

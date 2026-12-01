@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router";
-import { Building2, House, Info, Map, Route, Trees } from "lucide-react";
+import { Building2, House, Info, Map, MapPinned, Route, Trees } from "lucide-react";
 import { strings } from "../i18n";
 import { placesById } from "../lib/catalog";
 import { cn } from "../lib/utils";
@@ -18,6 +18,7 @@ const tabs = [
   { to: "/parks", label: strings.nav.parks, icon: Trees, end: false },
   { to: "/cities", label: strings.nav.cities, icon: Building2, end: false },
   { to: "/drives", label: strings.nav.drives, icon: Route, end: false },
+  { to: "/map", label: strings.nav.map, icon: MapPinned, end: false },
 ];
 
 export function AppShell() {
@@ -73,7 +74,7 @@ export function AppShell() {
           aria-label={strings.nav.main}
           className="fixed bottom-0 left-1/2 z-30 w-full max-w-lg -translate-x-1/2 border-t bg-card pb-[env(safe-area-inset-bottom)]"
         >
-          <div className="grid grid-cols-5">
+          <div className="grid grid-cols-6">
             {tabs.map((tab) => (
               <NavLink
                 key={tab.to}
