@@ -4,6 +4,7 @@ import { AboutScreen } from "./screens/AboutScreen";
 import { CitiesScreen } from "./screens/CitiesScreen";
 import { DrivesScreen } from "./screens/DrivesScreen";
 import { HomeScreen } from "./screens/HomeScreen";
+import { MapScreen } from "./screens/MapScreen";
 import { ParksScreen } from "./screens/ParksScreen";
 import { StatesScreen } from "./screens/StatesScreen";
 import { VisitProvider } from "./visits/VisitProvider";
@@ -18,6 +19,7 @@ const router = createHashRouter([
       { path: "parks", element: <ParksScreen /> },
       { path: "cities", element: <CitiesScreen /> },
       { path: "drives", element: <DrivesScreen /> },
+      { path: "map", element: <MapScreen /> },
       { path: "about", element: <AboutScreen /> },
     ],
   },
