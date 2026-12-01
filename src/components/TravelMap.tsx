@@ -303,26 +303,10 @@ export function TravelMap({
           {focusMissing ? strings.mapScreen.missingRoad : null}
         </p>
       ) : null}
-      {layers.parks && offMapParks.length > 0 ? (
-        <div className="space-y-2">
-          <p className="text-sm text-muted-foreground">{strings.mapScreen.offMap}</p>
-          {offMapParks.map((place) => (
-            <button
-              key={place.id}
-              type="button"
-              className={
-                highlightId === place.id
-                  ? "h-11 w-full rounded-xl border border-primary bg-card px-3 text-left text-sm font-medium ring-2 ring-primary"
-                  : "h-11 w-full rounded-xl border bg-card px-3 text-left text-sm font-medium"
-              }
-              onClick={() => choose(place.id)}
-            >
-              {place.name}
-            </button>
-          ))}
-        </div>
-      ) : null}
-      <div ref={frame} className="relative h-[62dvh] min-h-80 overflow-hidden rounded-2xl border bg-[#d7e6ec] touch-none">
+      <div
+        ref={frame}
+        className="relative h-[min(62dvh,calc(100dvh-19rem))] overflow-hidden rounded-2xl border bg-[#d7e6ec] touch-none"
+      >
         {width > 0 && height > 0 ? (
           <svg
             viewBox={`0 0 ${width} ${height}`}
@@ -479,6 +463,25 @@ export function TravelMap({
           {strings.mapScreen.legendByway}
         </span>
       </div>
+      {layers.parks && offMapParks.length > 0 ? (
+        <div className="space-y-2">
+          <p className="text-sm text-muted-foreground">{strings.mapScreen.offMap}</p>
+          {offMapParks.map((place) => (
+            <button
+              key={place.id}
+              type="button"
+              className={
+                highlightId === place.id
+                  ? "h-11 w-full rounded-xl border border-primary bg-card px-3 text-left text-sm font-medium ring-2 ring-primary"
+                  : "h-11 w-full rounded-xl border bg-card px-3 text-left text-sm font-medium"
+              }
+              onClick={() => choose(place.id)}
+            >
+              {place.name}
+            </button>
+          ))}
+        </div>
+      ) : null}
     </div>
   );
 }

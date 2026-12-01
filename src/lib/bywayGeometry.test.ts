@@ -65,4 +65,12 @@ describe("byway geometry", () => {
     expect(() => assertBywayGeometry(null)).toThrow(/not an object/);
     expect(() => assertBywayGeometry({ routes: [] })).toThrow(/missing routes/);
   });
+
+  it("rejects a route that is not a line of coordinate pairs", () => {
+    expect(() => assertBywayGeometry({ ...geometry, routes: { ...geometry.routes, bad: [[[1, 2]]] } })).toThrow(/bad/);
+    expect(() =>
+      assertBywayGeometry({ ...geometry, routes: { ...geometry.routes, bad: [[["no", 2], [3, 4]]] } }),
+    ).toThrow(/bad/);
+    expect(() => assertBywayGeometry({ ...geometry, routes: { ...geometry.routes, bad: "none" } })).toThrow(/bad/);
+  });
 });
